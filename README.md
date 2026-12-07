@@ -251,6 +251,7 @@ New to cellular security research? This section outlines the recommended path fo
 | **LLFuzz** | LLM-guided baseband firmware fuzzing for MediaTek/Samsung Shannon | [Paper](https://arxiv.org/abs/2507.09660) |
 | **Crocodile Hunter** | EFF tool for detecting rogue cell towers by wardriving | [GitHub](https://github.com/EFForg/crocodile-hunter) |
 | **SCAT** | Signaling Collection and Analysis Tool for Qualcomm/Samsung | [GitHub](https://github.com/fgsect/scat) |
+| **hicelltek-5g-lte-wireshark-traces** | 5G NR SA and 4G LTE RRC/NAS PCAPNG sample captures (Wireshark EXPORTED_PDU DLT 252), 3GPP display filters, and Python CLI frame inspector | [GitHub](https://github.com/tsebai/hicelltek-5g-lte-wireshark-traces) |
 | **Hermes** | FSM synthesis from natural language specifications | [GitHub](https://github.com/SyNSec-den/hermes-spec-to-fsm) |
 | **CellularLint** | Inconsistency detection in 4G/5G standards | [GitHub](https://github.com/CellularLint/cellularlint-codes) |
 | **5GReasoner** | Property-directed formal verification of 5G control-plane protocols | [Paper](https://dl.acm.org/doi/10.1145/3319535.3354263) |
